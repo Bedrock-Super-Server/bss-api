@@ -8,7 +8,7 @@ A plugin is a WebAssembly module, one `.wasm` file for every system and processo
 
 | bss-api | Bedrock Super Server | Minecraft |
 |---|---|---|
-| 2.3 | 0.2.50 | Bedrock 1.26.60 to 1.26.67 |
+| 2.3 | 0.2.50 | Bedrock 1.26.60 & 1.26.70 |
 | 2.1 | 0.2.45 | Bedrock 1.26.60 to 1.26.65 |
 | 2.0 | 0.2.40 | Bedrock 1.26.60 to 1.26.65 |
 | 1.10 | 0.2.30 | Bedrock 1.26.52 |
